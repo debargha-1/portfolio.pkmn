@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="firered">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>DEBARGHA CHATTERJEE — DATA ANALYST</title>
+  <meta name="description" content="Data Analyst portfolio. Python · ML · SQL · Power BI."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+  <!-- ══════════ SCANLINES OVERLAY ══════════ -->
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <!-- ══════════ LOADER ══════════ -->
+  <div class="loader" id="loader">
+    <canvas id="loaderCanvas"></canvas>
+    <div class="loader-inner">
+      <div class="loader-gba">
+        <div class="gba-screen">
+          <div class="gba-logo pixel-text" id="loaderLogo">PORTFOLIO<br/>VERSION</div>
+          <div class="gba-copyright pixel-text">© 2025 DEBARGHA</div>
+        </div>
+      </div>
+      <div class="loader-bar-wrap">
+        <div class="loader-bar-label pixel-text">LOADING…</div>
+        <div class="loader-track">
+          <div class="loader-fill" id="loaderFill"></div>
+          <div class="loader-fill-shine"></div>
+        </div>
+        <div class="loader-pct pixel-text" id="loaderPct">0%</div>
+      </div>
+      <div class="loader-hint pixel-text" id="loaderHint">PRESS START</div>
+    </div>
+  </div>
+
+  <!-- ══════════ NAVBAR ══════════ -->
+  <header class="navbar" id="navbar">
+    <nav class="nav-inner">
+      <a href="#home" class="nav-logo pixel-text">
+        <span class="logo-fire">🔥</span>DC
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">ABOUT</a></li>
+        <li><a href="#projects">PROJECTS</a></li>
+        <li><a href="#skills">SKILLS</a></li>
+        <li><a href="#experience">JOURNEY</a></li>
+        <li><a href="#certifications">BADGES</a></li>
+        <li><a href="#contact">CONTACT</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle pixel-text" id="themeToggle" aria-label="Toggle theme">
+          <span class="toggle-icon">☀</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about"          class="mob-link pixel-text">ABOUT</a></li>
+      <li><a href="#projects"       class="mob-link pixel-text">PROJECTS</a></li>
+      <li><a href="#skills"         class="mob-link pixel-text">SKILLS</a></li>
+      <li><a href="#experience"     class="mob-link pixel-text">JOURNEY</a></li>
+      <li><a href="#certifications" class="mob-link pixel-text">BADGES</a></li>
+      <li><a href="#contact"        class="mob-link pixel-text">CONTACT</a></li>
+    </ul>
+  </div>
+
+  <main>
+
+    <!-- ══════════ HERO ══════════ -->
+    <section class="hero" id="home">
+      <canvas id="heroCanvas"></canvas>
+      <div class="hero-inner">
+
+        <!-- Trainer card -->
+        <div class="trainer-card dialog-box fade-up">
+          <div class="dialog-chrome">
+            <div class="chrome-dot"></div><div class="chrome-dot"></div><div class="chrome-dot"></div>
+          </div>
+          <div class="trainer-card-body">
+            <div class="trainer-sprite">
+              <div class="sprite-frame">
+                <div class="sprite-pixel-art" id="trainerSprite"></div>
+              </div>
+              <div class="trainer-name pixel-text">DEBARGHA</div>
+            </div>
+            <div class="trainer-info">
+              <div class="info-row">
+                <span class="info-label pixel-text">CLASS</span>
+                <span class="info-val pixel-text">DATA ANALYST</span>
+              </div>
+              <div class="info-row">
+                <span class="info-label pixel-text">REGION</span>
+                <span class="info-val pixel-text">KOLKATA</span>
+              </div>
+              <div class="info-row">
+                <span class="info-label pixel-text">EXP</span>
+                <span class="info-val pixel-text">1.5+ YRS</span>
+              </div>
+              <div class="trainer-badges-row">
+                <span class="pixel-text badge-label">BADGES</span>
+                <div class="mini-badges">
+                  <span class="mbadge" title="Python">🔥</span>
+                  <span class="mbadge" title="ML">⚡</span>
+                  <span class="mbadge" title="SQL">💧</span>
+                  <span class="mbadge" title="Power BI">🌿</span>
+                  <span class="mbadge" title="NLP">🔮</span>
+                  <span class="mbadge" title="R">🌊</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero text -->
+        <div class="hero-text fade-up">
+          <div class="hero-tag pixel-text">
+            ▶ <span id="tagCycle">DATA ANALYST</span><span class="cursor-blink">_</span>
+          </div>
+          <h1 class="hero-title pixel-text">
+            DEBARGHA<br/><span class="fire-text">CHATTERJEE</span>
+          </h1>
+          <div class="dialog-box hero-dialog fade-up">
+            <p class="dialog-text outfit-text">
+              <span class="dialog-name pixel-text">PROF. OAK:</span><br/>
+              Turning raw data into decisions — with Python, ML &amp; a sharp eye for insight.
+            </p>
+          </div>
+          <div class="hero-cta fade-up">
+            <a href="#projects" class="btn btn-a pixel-text">▶ VIEW PROJECTS</a>
+            <a href="#contact"  class="btn btn-b pixel-text">  CONTACT</a>
+          </div>
+          <div class="hero-stats fade-up">
+            <div class="stat-box dialog-box">
+              <span class="stat-n pixel-text fire-text">1.5+</span>
+              <span class="stat-l pixel-text">YRS EXP</span>
+            </div>
+            <div class="stat-box dialog-box">
+              <span class="stat-n pixel-text fire-text">5+</span>
+              <span class="stat-l pixel-text">PROJECTS</span>
+            </div>
+            <div class="stat-box dialog-box">
+              <span class="stat-n pixel-text fire-text">4+</span>
+              <span class="stat-l pixel-text">STATES</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <div class="hero-scroll pixel-text">▼ SCROLL ▼</div>
+    </section>
+
+    <!-- pixel divider -->
+    <div class="px-div"><span class="pixel-text">░░▒▒▓▓██████▓▓▒▒░░</span></div>
+
+    <!-- ══════════ ABOUT ══════════ -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="sec-label pixel-text">▶ 02 / TRAINER PROFILE</div>
+        <div class="about-grid">
+
+          <div class="about-text fade-up">
+            <h2 class="sec-title pixel-text">ABOUT<br/><span class="fire-text">TRAINER</span></h2>
+            <div class="dialog-box about-dialog">
+              <p class="outfit-text">I'm a Data Analyst with 1.5+ years of experience translating complex datasets into clear, actionable intelligence. My work spans automated dashboard systems, NLP pipelines, fraud detection, and large-scale government tendering initiatives.</p>
+              <p class="outfit-text">I hold a <strong>B.Sc. in Statistics</strong> (Minor: Mathematics &amp; Economics) from the <strong>University of Calcutta</strong>.</p>
+            </div>
+            <div class="chip-row">
+              <span class="chip pixel-text">PYTHON</span>
+              <span class="chip pixel-text">ML</span>
+              <span class="chip pixel-text">SQL</span>
+              <span class="chip pixel-text">POWER BI</span>
+              <span class="chip pixel-text">TABLEAU</span>
+              <span class="chip pixel-text">NLP</span>
+            </div>
+          </div>
+
+          <!-- Pokédex style card -->
+          <div class="pokedex-card dialog-box fade-up">
+            <div class="pokedex-header pixel-text">
+              <span class="pdx-num">#0001</span>
+              <span class="pdx-title">TRAINER DATA</span>
+            </div>
+            <div class="pokedex-screen">
+              <div class="pdx-body">
+                <div class="pdx-row"><span class="pdx-key pixel-text">NAME</span><span class="pdx-val outfit-text">Debargha Chatterjee</span></div>
+                <div class="pdx-row"><span class="pdx-key pixel-text">CLASS</span><span class="pdx-val outfit-text">Data Analyst</span></div>
+                <div class="pdx-row"><span class="pdx-key pixel-text">BASE</span><span class="pdx-val outfit-text">Kolkata, WB</span></div>
+                <div class="pdx-row"><span class="pdx-key pixel-text">EXP</span><span class="pdx-val outfit-text">1.5+ Years</span></div>
+                <div class="pdx-row"><span class="pdx-key pixel-text">DEG.</span><span class="pdx-val outfit-text">B.Sc. Statistics</span></div>
+                <div class="pdx-row"><span class="pdx-key pixel-text">STATUS</span><span class="pdx-val fire-text outfit-text">OPEN TO WORK ●</span></div>
+              </div>
+            </div>
+            <div class="pokedex-footer pixel-text">
+              TYPE: <span class="fire-text">FIRE</span> / <span class="water-text">WATER</span> / <span class="leaf-text">GRASS</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <div class="px-div"><span class="pixel-text">░░▒▒▓▓██████▓▓▒▒░░</span></div>
+
+    <!-- ══════════ PROJECTS ══════════ -->
+    <section class="section projects-sec" id="projects">
+      <div class="container">
+        <div class="sec-label pixel-text">▶ 03 / BATTLE RECORD</div>
+        <h2 class="sec-title pixel-text fade-up">SELECTED<br/><span class="fire-text">BATTLES</span></h2>
+        <p class="sec-sub outfit-text fade-up">Victories in data science &amp; ML combat.</p>
+
+        <div class="projects-grid">
+
+          <div class="proj-card dialog-box fade-up">
+            <div class="card-fire-bar"></div>
+            <div class="card-head">
+              <span class="proj-num pixel-text">NO.001</span>
+              <span class="proj-type pixel-text type-fire">FIRE</span>
+            </div>
+            <h3 class="proj-title pixel-text">FRAUD<br/>DETECTOR</h3>
+            <p class="proj-full outfit-text">Credit Card Fraud Detection</p>
+            <p class="proj-desc outfit-text">284K+ transactions · SMOTE · Random Forest</p>
+            <div class="proj-stats">
+              <div class="pstat"><span class="pstat-key pixel-text">PREC</span><div class="mini-hp-bar"><div class="mini-hp-fill fire-fill" style="width:90%"></div></div><span class="pstat-val pixel-text">90%</span></div>
+              <div class="pstat"><span class="pstat-key pixel-text">REC.</span><div class="mini-hp-bar"><div class="mini-hp-fill green-fill" style="width:85%"></div></div><span class="pstat-val pixel-text">85%</span></div>
+              <div class="pstat"><span class="pstat-key pixel-text">F1</span><div class="mini-hp-bar"><div class="mini-hp-fill gold-fill" style="width:87%"></div></div><span class="pstat-val pixel-text">87%</span></div>
+            </div>
+            <a href="https://github.com/debargha-1" target="_blank" rel="noopener" class="proj-btn pixel-text">▶ VIEW</a>
+          </div>
+
+          <div class="proj-card dialog-box fade-up">
+            <div class="card-fire-bar"></div>
+            <div class="card-head">
+              <span class="proj-num pixel-text">NO.002</span>
+              <span class="proj-type pixel-text type-psychic">PSYCHIC</span>
+            </div>
+            <h3 class="proj-title pixel-text">SMS<br/>ANALYZER</h3>
+            <p class="proj-full outfit-text">SMS Chat Analysis with NLP</p>
+            <p class="proj-desc outfit-text">UCI Dataset · Spam Detection · Sentiment</p>
+            <div class="proj-stats">
+              <div class="pstat"><span class="pstat-key pixel-text">ACC.</span><div class="mini-hp-bar"><div class="mini-hp-fill fire-fill" style="width:97.68%"></div></div><span class="pstat-val pixel-text">97%</span></div>
+            </div>
+            <a href="https://github.com/debargha-1" target="_blank" rel="noopener" class="proj-btn pixel-text">▶ VIEW</a>
+          </div>
+
+          <div class="proj-card dialog-box fade-up">
+            <div class="card-fire-bar"></div>
+            <div class="card-head">
+              <span class="proj-num pixel-text">NO.003</span>
+              <span class="proj-type pixel-text type-water">WATER</span>
+            </div>
+            <h3 class="proj-title pixel-text">GLOBAL<br/>ECHOS</h3>
+            <p class="proj-full outfit-text">Real-Time Global News Tracker</p>
+            <p class="proj-desc outfit-text">GloVe · UMAP · K-Means · ASU Collab</p>
+            <div class="proj-stats">
+              <div class="pstat"><span class="pstat-key pixel-text">DIM.</span><div class="mini-hp-bar"><div class="mini-hp-fill green-fill" style="width:100%"></div></div><span class="pstat-val pixel-text">100D</span></div>
+            </div>
+            <a href="https://github.com/debargha-1" target="_blank" rel="noopener" class="proj-btn pixel-text">▶ VIEW</a>
+          </div>
+
+          <div class="proj-card dialog-box fade-up">
+            <div class="card-fire-bar"></div>
+            <div class="card-head">
+              <span class="proj-num pixel-text">NO.004</span>
+              <span class="proj-type pixel-text type-normal">NORMAL</span>
+            </div>
+            <h3 class="proj-title pixel-text">GENRE<br/>MASTER</h3>
+            <p class="proj-full outfit-text">Movie Genre Classification</p>
+            <p class="proj-desc outfit-text">5K+ TMDB Movies · XGBoost · TF-IDF</p>
+            <div class="proj-stats">
+              <div class="pstat"><span class="pstat-key pixel-text">F1</span><div class="mini-hp-bar"><div class="mini-hp-fill gold-fill" style="width:84.7%"></div></div><span class="pstat-val pixel-text">84%</span></div>
+            </div>
+            <a href="https://github.com/debargha-1" target="_blank" rel="noopener" class="proj-btn pixel-text">▶ VIEW</a>
+          </div>
+
+          <div class="proj-card dialog-box fade-up">
+            <div class="card-fire-bar"></div>
+            <div class="card-head">
+              <span class="proj-num pixel-text">NO.005</span>
+              <span class="proj-type pixel-text type-grass">GRASS</span>
+            </div>
+            <h3 class="proj-title pixel-text">CANCER<br/>PREDICT</h3>
+            <p class="proj-full outfit-text">Breast Cancer Risk Prediction</p>
+            <p class="proj-desc outfit-text">Wisconsin Dataset · PCA · Logistic Reg.</p>
+            <div class="proj-stats">
+              <div class="pstat"><span class="pstat-key pixel-text">ACC.</span><div class="mini-hp-bar"><div class="mini-hp-fill fire-fill" style="width:96.1%"></div></div><span class="pstat-val pixel-text">96%</span></div>
+            </div>
+            <a href="https://github.com/debargha-1" target="_blank" rel="noopener" class="proj-btn pixel-text">▶ VIEW</a>
+          </div>
+
+          <div class="proj-card dialog-box fade-up">
+            <div class="card-fire-bar"></div>
+            <div class="card-head">
+              <span class="proj-num pixel-text">NO.006</span>
+              <span class="proj-type pixel-text type-electric">ELECTRIC</span>
+            </div>
+            <h3 class="proj-title pixel-text">AUTO<br/>DASHBOARD</h3>
+            <p class="proj-full outfit-text">Automated Dashboard System</p>
+            <p class="proj-desc outfit-text">Python · Pandas · Gradio · Live at Work</p>
+            <div class="proj-stats">
+              <div class="pstat"><span class="pstat-key pixel-text">LIVE</span><div class="mini-hp-bar"><div class="mini-hp-fill green-fill" style="width:100%"></div></div><span class="pstat-val pixel-text">✓</span></div>
+            </div>
+            <a href="https://github.com/debargha-1" target="_blank" rel="noopener" class="proj-btn pixel-text">▶ VIEW</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <div class="px-div"><span class="pixel-text">░░▒▒▓▓██████▓▓▒▒░░</span></div>
+
+    <!-- ══════════ SKILLS ══════════ -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="sec-label pixel-text">▶ 04 / POKÉMON STATS</div>
+        <h2 class="sec-title pixel-text fade-up">TECHNICAL<br/><span class="fire-text">MOVES</span></h2>
+
+        <div class="skills-layout">
+
+          <!-- HP bar skills -->
+          <div class="skills-bars fade-up">
+            <div class="dialog-box skills-box">
+              <div class="skills-box-title pixel-text">▶ BATTLE STATS</div>
+
+              <div class="hp-row" data-pct="92">
+                <div class="hp-label pixel-text">PYTHON</div>
+                <div class="hp-track-wrap">
+                  <div class="hp-track">
+                    <div class="hp-fill fire-hp" style="width:0%"></div>
+                  </div>
+                  <span class="hp-num pixel-text">92<span class="hp-slash">/</span>100</span>
+                </div>
+              </div>
+
+              <div class="hp-row" data-pct="85">
+                <div class="hp-label pixel-text">VIZ TOOLS</div>
+                <div class="hp-track-wrap">
+                  <div class="hp-track">
+                    <div class="hp-fill gold-hp" style="width:0%"></div>
+                  </div>
+                  <span class="hp-num pixel-text">85<span class="hp-slash">/</span>100</span>
+                </div>
+              </div>
+
+              <div class="hp-row" data-pct="82">
+                <div class="hp-label pixel-text">MACH. LEARN</div>
+                <div class="hp-track-wrap">
+                  <div class="hp-track">
+                    <div class="hp-fill green-hp" style="width:0%"></div>
+                  </div>
+                  <span class="hp-num pixel-text">82<span class="hp-slash">/</span>100</span>
+                </div>
+              </div>
+
+              <div class="hp-row" data-pct="80">
+                <div class="hp-label pixel-text">NLP</div>
+                <div class="hp-track-wrap">
+                  <div class="hp-track">
+                    <div class="hp-fill fire-hp" style="width:0%"></div>
+                  </div>
+                  <span class="hp-num pixel-text">80<span class="hp-slash">/</span>100</span>
+                </div>
+              </div>
+
+              <div class="hp-row" data-pct="78">
+                <div class="hp-label pixel-text">SQL</div>
+                <div class="hp-track-wrap">
+                  <div class="hp-track">
+                    <div class="hp-fill water-hp" style="width:0%"></div>
+                  </div>
+                  <span class="hp-num pixel-text">78<span class="hp-slash">/</span>100</span>
+                </div>
+              </div>
+
+              <div class="hp-row" data-pct="76">
+                <div class="hp-label pixel-text">R LANG</div>
+                <div class="hp-track-wrap">
+                  <div class="hp-track">
+                    <div class="hp-fill gold-hp" style="width:0%"></div>
+                  </div>
+                  <span class="hp-num pixel-text">76<span class="hp-slash">/</span>100</span>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Move sets -->
+          <div class="skills-tags fade-up">
+
+            <div class="moveset-box dialog-box">
+              <div class="moveset-title pixel-text">🔥 FIRE MOVES</div>
+              <div class="moves-grid">
+                <span class="move-btn pixel-text">PYTHON</span>
+                <span class="move-btn pixel-text">PANDAS</span>
+                <span class="move-btn pixel-text">NUMPY</span>
+                <span class="move-btn pixel-text">GRADIO</span>
+              </div>
+            </div>
+
+            <div class="moveset-box dialog-box">
+              <div class="moveset-title pixel-text">⚡ ELECTRIC MOVES</div>
+              <div class="moves-grid">
+                <span class="move-btn pixel-text">SCIKIT</span>
+                <span class="move-btn pixel-text">XGBOOST</span>
+                <span class="move-btn pixel-text">NLTK</span>
+                <span class="move-btn pixel-text">TF-IDF</span>
+              </div>
+            </div>
+
+            <div class="moveset-box dialog-box">
+              <div class="moveset-title pixel-text">💧 WATER MOVES</div>
+              <div class="moves-grid">
+                <span class="move-btn pixel-text">TABLEAU</span>
+                <span class="move-btn pixel-text">POWER BI</span>
+                <span class="move-btn pixel-text">PLOTLY</span>
+                <span class="move-btn pixel-text">GGPLOT2</span>
+              </div>
+            </div>
+
+            <div class="moveset-box dialog-box">
+              <div class="moveset-title pixel-text">🌿 GRASS MOVES</div>
+              <div class="moves-grid">
+                <span class="move-btn pixel-text">SELENIUM</span>
+                <span class="move-btn pixel-text">BS4</span>
+                <span class="move-btn pixel-text">CREW AI</span>
+                <span class="move-btn pixel-text">SQL</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="px-div"><span class="pixel-text">░░▒▒▓▓██████▓▓▒▒░░</span></div>
+
+    <!-- ══════════ EXPERIENCE ══════════ -->
+    <section class="section exp-sec" id="experience">
+      <div class="container">
+        <div class="sec-label pixel-text">▶ 05 / TRAINER JOURNEY</div>
+        <h2 class="sec-title pixel-text fade-up">WORK<br/><span class="fire-text">HISTORY</span></h2>
+
+        <div class="tl-layout fade-up">
+          <!-- Tab buttons styled as town map locations -->
+          <div class="tl-tabs" id="tlTabs">
+            <button class="tl-tab active pixel-text" data-tab="0">
+              <span class="tab-icon">🏙️</span>
+              <span class="tab-name">LYNQ HQ</span>
+              <span class="tab-date">APR 2025–NOW</span>
+            </button>
+            <button class="tl-tab pixel-text" data-tab="1">
+              <span class="tab-icon">🏢</span>
+              <span class="tab-name">LYNQ BASE</span>
+              <span class="tab-date">FEB–MAR 2025</span>
+            </button>
+            <button class="tl-tab pixel-text" data-tab="2">
+              <span class="tab-icon">🔬</span>
+              <span class="tab-name">AGENIXAI</span>
+              <span class="tab-date">JAN–APR 2025</span>
+            </button>
+            <button class="tl-tab pixel-text" data-tab="3">
+              <span class="tab-icon">📊</span>
+              <span class="tab-name">OZIBOOK</span>
+              <span class="tab-date">SEP–DEC 2024</span>
+            </button>
+          </div>
+
+          <div class="tl-panels">
+
+            <div class="tl-panel dialog-box active" data-panel="0">
+              <div class="panel-chrome">
+                <div class="panel-role pixel-text">DATA ANALYST <span class="current-badge pixel-text">★ CURRENT</span></div>
+                <div class="panel-company outfit-text">Eastern Organic Fertilizer Pvt. Ltd. (LYNQ Group) · Kolkata</div>
+              </div>
+              <ul class="panel-bullets">
+                <li class="outfit-text">Built end-to-end Automated Dashboard Generation System using Python (Pandas, Matplotlib &amp; Gradio) — reducing manual workload, enabling faster on-demand operational metrics.</li>
+                <li class="outfit-text">Structuring &amp; analyzing large-scale site-wise operational datasets for billing — improving data accuracy to support revenue generation.</li>
+                <li class="outfit-text">Key role in 5+ Government Tendering Initiatives across 4+ Indian states.</li>
+              </ul>
+              <div class="panel-tech">
+                <span class="pixel-text">PYTHON</span><span class="pixel-text">PANDAS</span><span class="pixel-text">GRADIO</span><span class="pixel-text">POWER BI</span>
+              </div>
+            </div>
+
+            <div class="tl-panel dialog-box" data-panel="1">
+              <div class="panel-chrome">
+                <div class="panel-role pixel-text">DATA ANALYST INTERN</div>
+                <div class="panel-company outfit-text">Eastern Organic Fertilizer Pvt. Ltd. (LYNQ Group) · Kolkata</div>
+              </div>
+              <ul class="panel-bullets">
+                <li class="outfit-text">Developed dashboards from site-wise processing data using Python, MS Excel &amp; Power BI to monitor operational metrics.</li>
+                <li class="outfit-text">Cleaned &amp; structured workforce attendance and productivity data for 500+ employees, streamlining HR reporting.</li>
+              </ul>
+              <div class="panel-tech">
+                <span class="pixel-text">PYTHON</span><span class="pixel-text">MS EXCEL</span><span class="pixel-text">POWER BI</span>
+              </div>
+            </div>
+
+            <div class="tl-panel dialog-box" data-panel="2">
+              <div class="panel-chrome">
+                <div class="panel-role pixel-text">DATA SCIENTIST INTERN</div>
+                <div class="panel-company outfit-text">AgenixAI</div>
+              </div>
+              <ul class="panel-bullets">
+                <li class="outfit-text">Scraped 25,000+ medical websites using BeautifulSoup &amp; Selenium to build a comprehensive healthcare database.</li>
+                <li class="outfit-text">Designed a Multi-Agent AI system using Crew AI to retrieve medical research papers and compile structured documents.</li>
+                <li class="outfit-text">Collaborated with developers, domain experts &amp; compliance officers for regulatory adherence.</li>
+              </ul>
+              <div class="panel-tech">
+                <span class="pixel-text">PYTHON</span><span class="pixel-text">SELENIUM</span><span class="pixel-text">BS4</span><span class="pixel-text">CREW AI</span>
+              </div>
+            </div>
+
+            <div class="tl-panel dialog-box" data-panel="3">
+              <div class="panel-chrome">
+                <div class="panel-role pixel-text">DATA ANALYST INTERN</div>
+                <div class="panel-company outfit-text">Ozibook</div>
+              </div>
+              <ul class="panel-bullets">
+                <li class="outfit-text">Engaged in lead generation — identifying potential clients and conducting market research.</li>
+                <li class="outfit-text">Performed data scraping using Python (BeautifulSoup &amp; Selenium) from LinkedIn, Instagram &amp; other platforms.</li>
+                <li class="outfit-text">Supported data analysis &amp; visualization across 6+ client projects using Excel &amp; Google Sheets.</li>
+              </ul>
+              <div class="panel-tech">
+                <span class="pixel-text">PYTHON</span><span class="pixel-text">EXCEL</span><span class="pixel-text">G. SHEETS</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="px-div"><span class="pixel-text">░░▒▒▓▓██████▓▓▒▒░░</span></div>
+
+    <!-- ══════════ CERTIFICATIONS ══════════ -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <div class="sec-label pixel-text">▶ 06 / GYM BADGES</div>
+        <h2 class="sec-title pixel-text fade-up">EARNED<br/><span class="fire-text">BADGES</span></h2>
+        <p class="sec-sub outfit-text fade-up">Credentials collected on the journey.</p>
+
+        <div class="cert-grid">
+
+          <div class="cert-card dialog-box fade-up">
+            <div class="badge-icon">🏆</div>
+            <div class="cert-info">
+              <div class="cert-name pixel-text">STATISTICS BADGE</div>
+              <div class="cert-issuer outfit-text">B.Sc. Statistics · University of Calcutta · Minor: Maths &amp; Economics</div>
+            </div>
+          </div>
+
+          <div class="cert-card dialog-box fade-up">
+            <div class="badge-icon">🌟</div>
+            <div class="cert-info">
+              <div class="cert-name pixel-text">OPEN SOURCE BADGE</div>
+              <div class="cert-issuer outfit-text">Arizona State University · Unit for Data Science – Fall 2024</div>
+            </div>
+          </div>
+
+          <div class="cert-card dialog-box fade-up">
+            <div class="badge-icon">🔥</div>
+            <div class="cert-info">
+              <div class="cert-name pixel-text">PYTHON BADGE</div>
+              <div class="cert-issuer outfit-text">Self-directed · Applied across 5+ professional roles</div>
+            </div>
+          </div>
+
+          <div class="cert-card dialog-box fade-up">
+            <div class="badge-icon">⚡</div>
+            <div class="cert-info">
+              <div class="cert-name pixel-text">ML &amp; NLP BADGE</div>
+              <div class="cert-issuer outfit-text">Project-based applied learning</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <div class="px-div"><span class="pixel-text">░░▒▒▓▓██████▓▓▒▒░░</span></div>
+
+    <!-- ══════════ CONTACT ══════════ -->
+    <section class="section contact-sec" id="contact">
+      <div class="container">
+        <div class="sec-label pixel-text">▶ 07 / SEND MESSAGE</div>
+        <h2 class="sec-title pixel-text fade-up">WANT TO<br/><span class="fire-text">BATTLE?</span></h2>
+        <p class="sec-sub outfit-text fade-up">Open to full-time roles, freelance &amp; collabs. I respond within 24hrs.</p>
+
+        <div class="contact-stack fade-up">
+
+          <a href="mailto:chatterjeedebargha16@gmail.com" class="contact-row dialog-box">
+            <div class="cr-icon">✉️</div>
+            <div class="cr-info">
+              <div class="cr-label pixel-text">// EMAIL</div>
+              <div class="cr-val outfit-text">chatterjeedebargha16@gmail.com</div>
+            </div>
+            <div class="cr-arrow pixel-text">▶</div>
+          </a>
+
+          <a href="https://linkedin.com/in/debargha-chatterjee01" target="_blank" rel="noopener" class="contact-row dialog-box">
+            <div class="cr-icon">💼</div>
+            <div class="cr-info">
+              <div class="cr-label pixel-text">// LINKEDIN</div>
+              <div class="cr-val outfit-text">in/debargha-chatterjee01</div>
+            </div>
+            <div class="cr-arrow pixel-text">▶</div>
+          </a>
+
+          <a href="https://github.com/debargha-1" target="_blank" rel="noopener" class="contact-row dialog-box">
+            <div class="cr-icon">⌨️</div>
+            <div class="cr-info">
+              <div class="cr-label pixel-text">// GITHUB</div>
+              <div class="cr-val outfit-text">github.com/debargha-1</div>
+            </div>
+            <div class="cr-arrow pixel-text">▶</div>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══════════ FOOTER ══════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="foot-inner dialog-box">
+        <span class="pixel-text foot-logo">🔥 DC — DEBARGHA CHATTERJEE</span>
+        <span class="pixel-text foot-mid">KOLKATA · 2025</span>
+        <span class="pixel-text foot-copy">© 2025 ALL RIGHTS RESERVED</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
